@@ -4,7 +4,7 @@
   "currency": "USD",
   "unit": "troy_ounce",
   "firstRecordedAt": "2026-06-17T21:31:45Z",
-  "lastUpdated": "2026-12-16T10:09:06Z",
+  "lastUpdated": "2026-12-16T17:53:35Z",
   "entries": [
     {
       "recordedAt": "2026-06-17T21:31:45Z",
@@ -13222,6 +13222,22 @@
           "bid": 42.0915,
           "ask": 42.1345,
           "spot": 42.11
+        }
+      }
+    },
+    {
+      "recordedAt": "2026-12-16T17:53:35Z",
+      "sourceUpdatedAt": "2026-12-16T17:53:34Z",
+      "metals": {
+        "gold": {
+          "bid": 3623.819,
+          "ask": 3624.481,
+          "spot": 3624.15
+        },
+        "silver": {
+          "bid": 41.7045,
+          "ask": 41.7471,
+          "spot": 41.73
         }
       }
     }
