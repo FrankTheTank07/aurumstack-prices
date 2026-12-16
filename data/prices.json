@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-16T02:53:31Z",
-  "sourceUpdatedAt": "2026-12-16T02:53:30Z",
-  "previousUpdatedAt": "2026-12-15T16:38:39Z",
+  "updatedAt": "2026-12-16T10:09:06Z",
+  "sourceUpdatedAt": "2026-12-16T10:09:05Z",
+  "previousUpdatedAt": "2026-12-16T02:53:31Z",
   "dayStartAt": "2026-12-16T00:00:00Z",
   "source": "Swissquote public quotes",
   "currency": "USD",
   "unit": "troy_ounce",
   "metals": {
     "gold": {
-      "spot": 3684.80,
-      "previousSpot": 3696.47,
-      "change": -11.67,
-      "changePercent": -0.32,
+      "spot": 3669.15,
+      "previousSpot": 3684.80,
+      "change": -15.65,
+      "changePercent": -0.42,
       "dayOpenSpot": 3684.80,
-      "dayChange": 0,
-      "dayChangePercent": 0
+      "dayChange": -15.65,
+      "dayChangePercent": -0.42
     },
     "silver": {
-      "spot": 42.38,
-      "previousSpot": 42.88,
-      "change": -0.5,
-      "changePercent": -1.17,
+      "spot": 42.11,
+      "previousSpot": 42.38,
+      "change": -0.27,
+      "changePercent": -0.64,
       "dayOpenSpot": 42.38,
-      "dayChange": 0,
-      "dayChangePercent": 0
+      "dayChange": -0.27,
+      "dayChangePercent": -0.64
     }
   }
 }
